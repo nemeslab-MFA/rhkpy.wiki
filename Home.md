@@ -1,4 +1,4 @@
-# Using:
+# Up to v1.3.1, developed using:
 - holoviews: 1.17.0
 - bokeh: 3.2.2
 - hvplot: 0.8.4
